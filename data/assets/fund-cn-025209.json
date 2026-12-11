@@ -11,99 +11,7 @@
   },
   "market": {
     "holding_report_date": "2026 Q3",
-    "holdings": [
-      {
-        "code": "603986.SH",
-        "name": "兆易创新",
-        "weight_pct": 7.76,
-        "change_pct": -3.75,
-        "latest_price": 231.89
-      },
-      {
-        "code": "300223.SZ",
-        "name": "君正股份",
-        "weight_pct": 7.45,
-        "change_pct": -5.17,
-        "latest_price": 95.66
-      },
-      {
-        "code": "688825.SH",
-        "name": "长鑫科技",
-        "weight_pct": 7.18,
-        "change_pct": 0.51,
-        "latest_price": 39.3
-      },
-      {
-        "code": "688536.SH",
-        "name": "思瑞浦",
-        "weight_pct": 6.76,
-        "change_pct": -3.41,
-        "latest_price": 234.8
-      },
-      {
-        "code": "300661.SZ",
-        "name": "圣邦股份",
-        "weight_pct": 6.63,
-        "change_pct": -5.13,
-        "latest_price": 78.05
-      },
-      {
-        "code": "300475.SZ",
-        "name": "香农芯创",
-        "weight_pct": 6.53,
-        "change_pct": 3.51,
-        "latest_price": 101.4
-      },
-      {
-        "code": "688766.SH",
-        "name": "普冉股份",
-        "weight_pct": 6.26,
-        "change_pct": -5.05,
-        "latest_price": 210.8
-      },
-      {
-        "code": "301308.SZ",
-        "name": "江波龙",
-        "weight_pct": 5.3,
-        "change_pct": -5.25,
-        "latest_price": 206.6
-      },
-      {
-        "code": "605111.SH",
-        "name": "新洁能",
-        "weight_pct": 4.4,
-        "change_pct": -5.87,
-        "latest_price": 35.41
-      },
-      {
-        "code": "688525.SH",
-        "name": "佰维存储",
-        "weight_pct": 4.22,
-        "change_pct": -4.76,
-        "latest_price": 139.02
-      }
-    ],
     "history": [
-      {
-        "date": "2026-11-09",
-        "nav": 1.8016,
-        "change_pct": -0.65
-      },
-      {
-        "date": "2026-11-10",
-        "nav": 1.8256,
-        "change_pct": 1.33
-      },
-      {
-        "date": "2026-11-11",
-        "nav": 1.8986,
-        "change_pct": 4.0
-      },
-      {
-        "date": "2026-11-12",
-        "nav": 1.8747,
-        "change_pct": -1.26
-      },
       {
         "date": "2026-11-13",
         "nav": 1.7954,
@@ -183,6 +91,98 @@
         "date": "2026-12-04",
         "nav": 1.7294,
         "change_pct": -3.13
+      },
+      {
+        "date": "2026-12-07",
+        "nav": 1.6698,
+        "change_pct": -3.45
+      },
+      {
+        "date": "2026-12-08",
+        "nav": 1.7147,
+        "change_pct": 2.69
+      },
+      {
+        "date": "2026-12-09",
+        "nav": 1.679,
+        "change_pct": -2.08
+      },
+      {
+        "date": "2026-12-10",
+        "nav": 1.6901,
+        "change_pct": 0.66
+      }
+    ],
+    "holdings": [
+      {
+        "code": "603986.SH",
+        "name": "兆易创新",
+        "weight_pct": 7.76,
+        "change_pct": -3.24,
+        "latest_price": 219.71
+      },
+      {
+        "code": "300223.SZ",
+        "name": "君正股份",
+        "weight_pct": 7.45,
+        "change_pct": -1.52,
+        "latest_price": 93.16
+      },
+      {
+        "code": "688825.SH",
+        "name": "长鑫科技",
+        "weight_pct": 7.18,
+        "change_pct": -3.19,
+        "latest_price": 40.42
+      },
+      {
+        "code": "688536.SH",
+        "name": "思瑞浦",
+        "weight_pct": 6.76,
+        "change_pct": -1.52,
+        "latest_price": 204.06
+      },
+      {
+        "code": "300661.SZ",
+        "name": "圣邦股份",
+        "weight_pct": 6.63,
+        "change_pct": -1.81,
+        "latest_price": 66.9
+      },
+      {
+        "code": "300475.SZ",
+        "name": "香农芯创",
+        "weight_pct": 6.53,
+        "change_pct": -7.02,
+        "latest_price": 102.88
+      },
+      {
+        "code": "688766.SH",
+        "name": "普冉股份",
+        "weight_pct": 6.26,
+        "change_pct": -2.74,
+        "latest_price": 197.82
+      },
+      {
+        "code": "301308.SZ",
+        "name": "江波龙",
+        "weight_pct": 5.3,
+        "change_pct": -3.13,
+        "latest_price": 200.19
+      },
+      {
+        "code": "605111.SH",
+        "name": "新洁能",
+        "weight_pct": 4.4,
+        "change_pct": -3.02,
+        "latest_price": 35.04
+      },
+      {
+        "code": "688525.SH",
+        "name": "佰维存储",
+        "weight_pct": 4.22,
+        "change_pct": -1.16,
+        "latest_price": 148.0
       }
     ]
   },
@@ -195,7 +195,7 @@
         "source": "工业和信息化部",
         "source_url": "https://www.miit.gov.cn",
         "published_at": "2026-12-02T18:29:00+08:00",
-        "retrieved_at": "2026-12-05T15:16:11.503454+00:00",
+        "retrieved_at": "2026-12-11T10:29:04.139477+00:00",
         "region": "CN"
       },
       {
@@ -204,7 +204,7 @@
         "source": "中国证券监督管理委员会",
         "source_url": "https://www.csrc.gov.cn",
         "published_at": "2026-11-30T21:09:22+00:00",
-        "retrieved_at": "2026-12-05T15:16:11.503454+00:00",
+        "retrieved_at": "2026-12-11T10:29:04.139477+00:00",
         "region": "CN"
       },
       {
@@ -213,7 +213,7 @@
         "source": "中国证券监督管理委员会",
         "source_url": "https://www.csrc.gov.cn",
         "published_at": "2026-11-30T19:11:12+00:00",
-        "retrieved_at": "2026-12-05T15:16:11.503454+00:00",
+        "retrieved_at": "2026-12-11T10:29:04.139477+00:00",
         "region": "CN"
       },
       {
@@ -222,54 +222,63 @@
         "source": "中国证券监督管理委员会",
         "source_url": "https://www.csrc.gov.cn",
         "published_at": "2026-11-28T20:10:48+00:00",
-        "retrieved_at": "2026-12-05T15:16:11.503454+00:00",
+        "retrieved_at": "2026-12-11T10:29:04.139477+00:00",
         "region": "CN"
       },
       {
-        "title": "上海韦尔半导体股份有限公司首次公开发行股票申请文件反馈意见 - 中国证券监督管理委员会",
-        "article_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FclN3MElXVG9fWEMyTXpzRm1ZVXlmQTlDOEpGeXZLM2otem0xQzhpdlNDb0hkVkFmSm5teDREdVRWZmRRN0FHVWtZT2FJLTd1bmRYRlA4UGNWUnBXcXR4bXBjOWpQWVZCVVlF?oc=5",
+        "title": "关于上海星思半导体股份有限公司境外发行上市及境内未上市股份“全流通”备案通知书 - 中国证券监督管理委员会",
+        "article_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wdER4djZQM0RwcFNjcG9rTWVqZTJvT21xUy15bEJyZVQtZUJ6NVA5UVlDd0d0T3o0QWN3WkdSSjhzNWFScUxYSkdIeFU5alRvbUhIM0FLSk5XTFpQV3FpU3doZWZPX3JXMWhJ?oc=5",
         "source": "中国证券监督管理委员会",
         "source_url": "https://www.csrc.gov.cn",
-        "published_at": "2026-11-23T11:54:54+00:00",
-        "retrieved_at": "2026-12-05T15:16:11.503454+00:00",
+        "published_at": "2026-11-20T08:00:00+00:00",
+        "retrieved_at": "2026-12-11T10:29:04.139477+00:00",
         "region": "CN"
       },
       {
-        "title": "普冉半导体（上海）股份有限公司注册阶段问询问题 - 中国证券监督管理委员会",
-        "article_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85dlVYekdveWc5dEl2V3pScXJyMjNZWlpoX1BtWVVFSzdPR1hST2ZkVmo5cDZTUVFNcXM2VGZMNlhUS2YySHU2RUctcVBFV1ljbk5WQmdhbzdIOUFBNmNPYzk1WV8wTDZZRjBN?oc=5",
-        "source": "中国证券监督管理委员会",
+        "title": "陕西源杰半导体科技股份有限公司问询回复_中国证券监督管理委员会 - 中国证券监督委员会",
+        "article_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vdFJUYjVybkY3clJkYVNNTmZ2ak92TE8tSkpabEJyNFNnYXA5RDhlMWoyN1dkMk9ZZU1IVGd3eWFuZ0NTdjJwYWprdkZxb0N3RERsVEwwajN4V2c2SXozMWxyczJVSU92Ymdv?oc=5",
+        "source": "中国证券监督委员会",
         "source_url": "https://www.csrc.gov.cn",
-        "published_at": "2026-11-23T10:30:05+00:00",
-        "retrieved_at": "2026-12-05T15:16:11.503454+00:00",
+        "published_at": "2026-11-05T10:34:35+00:00",
+        "retrieved_at": "2026-12-11T10:29:04.139477+00:00",
         "region": "CN"
       }
     ],
     "INTL": [
+      {
+        "title": "The Next Decade of Semiconductor Scaling - SEMI.org",
+        "article_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FbnZDd1NKN0JEbi1PMEU1NkUzdVRkLVc2VENIZk1EZGJNYndfeU9NQlJFb25PbExEdmJBMVNoRnFZZDZ4YWJOS2FWMmQ0SnVmQWhpZHA5TVZ6RXhkQWt5UjBKV0s1amg2YWFzcGtTMmFWZw?oc=5",
+        "source": "SEMI.org",
+        "source_url": "https://www.semi.org",
+        "published_at": "2026-12-11T06:51:00+00:00",
+        "retrieved_at": "2026-12-11T10:29:07.098659+00:00",
+        "region": "INTL"
+      },
+      {
+        "title": "Global Semiconductor Equipment Sales Projected to Reach a Record of $279 Billion in 2028, SEMI Reports - SEMI.org",
+        "article_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdEtRVklveTU0ZzBxVnYwTC1JQUlEN09xcmFhRlFNRE8zdnd0ZjExMkl3WFowUHRKTHd5ZEpPWi1kLUNULWQxWjBhRUx6X1BlakZNS3ZJYWduVVVfVWJETlJUWGZTbmUxcHdQZFlid0ZYVEZEblQyd2h1MnBvTS1PLXQxOTVnWW9jdkFhREdwUGRKelRnV3FNYTl2U1AtanI5bi1hMTJoTTk4bUxYTTMyX2RMeFNNUVdraVlid0tLX0JYcHZJTFVEM09NQ0VLbVJPcUlhNmNNcnV4UF95dURoTjFhd3F0QQ?oc=5",
+        "source": "SEMI.org",
+        "source_url": "https://www.semi.org",
+        "published_at": "2026-12-09T01:24:08+00:00",
+        "retrieved_at": "2026-12-11T10:29:07.098659+00:00",
+        "region": "INTL"
+      },
       {
         "title": "Global Semiconductor Market More Than Doubles to $1.8T in 2026, Projected to Reach $2.6T in 2027 - WSTS",
         "article_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZVJDLTU3c2pEckIwcDZ6dG9jS201LUs2Zzh0OTdIOVJSTHhpV09TNWVNaHpmOVk5Ml9kRURBVkYwUENXVVh6SWU3Q0phVnlBRmIwRG5qdHFqSlRkTzFieWxmZVNKMVA1cWlzTmVvS3RKM3hGdVpUazRlNzdpM0VZZGx3RUFUQ1ZCT0ZqMnpjTktHUzI4SHphR3o1dklteW8tbFg0QnVwZXlCRnQtOWhZSndKXy13UQ?oc=5",
         "source": "WSTS",
         "source_url": "https://www.wsts.org",
         "published_at": "2026-12-01T07:16:33+00:00",
-        "retrieved_at": "2026-12-05T15:16:16.585880+00:00",
+        "retrieved_at": "2026-12-11T10:29:07.098659+00:00",
         "region": "INTL"
       },
       {
-        "title": "From Military Service to Semiconductor Careers: Building Stronger Pathways for Veterans - SEMI.org",
-        "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUGJ0YjYwdlpOWG9KZG11TTdnOFRENGVKMmVzNkdVNzRLblhKOTVkOHRpOG8zN0pDMkVIUm1COTZ4czVJaHVuLXpaUUFPZUpKNllpSFJoVzlmRU9YMjQ3RzcwZERUUDl5OGFKaUlyNzFoX3pMT0VNa2dieHNLSTFEeEVxLUpyZFFSTUxrVmdqM2hWVHUxWnYzajF6dTNaTDdFc2VrUlZ1ZjBaN2NiNklaOGQxTndZdHM?oc=5",
+        "title": "From Wafer to Chip: The Basics of Semiconductor Manufacturing (Asia) | SEMI - SEMI.org",
+        "article_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMlhNY1NQOFVNUHQ2aGg0MkVMaVZBV3lpNkM1SHJlcUNtTEtWWnJWYkRzQW11S2JZTlpIWko4Qnlad3ZzZUotNjRlMmxoOWEta2JsMEJ3bnUyTXlEVEZ5UG9DNWRPZDgwUmptbWgtSjh1NklFZzhiSHJ2Nk12SjNBT0N1eHB5N1p2WUE?oc=5",
         "source": "SEMI.org",
         "source_url": "https://www.semi.org",
-        "published_at": "2026-11-11T08:00:00+00:00",
-        "retrieved_at": "2026-12-05T15:16:16.585880+00:00",
-        "region": "INTL"
-      },
-      {
-        "title": "SEMI Foundation Launches Global Chip the Future Challenge™ to Inspire the Next Generation of Semiconductor Innovators - SEMI.org",
-        "article_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb19ZdWRDN1lBVjRpeWhxc0FhbUtiNkZ4cjhWbHkwa1FQNjV1eXJLTkVIMzVBQ1NrVDc3MFpaaUFMWWRJcHFoTnE1Wi1tMzBSSzMwaG5vUmUyNkxPZDY5bWpieDM2Q1VXSDBpVWlONG1HQnp2ekc5TDZKelNzcDBnQk9ha3pIeTVfTlFrNjhPNlBWUkJQQzhRcnUtbWZrSjAyekVXaG5rWlBtX1VqdHFOLVFjQTVmd1RETzViWEp4VS1IbjNzeFY3SUZuOUJ3ajRPM2RWLWFn?oc=5",
-        "source": "SEMI.org",
-        "source_url": "https://www.semi.org",
-        "published_at": "2026-11-06T08:00:00+00:00",
-        "retrieved_at": "2026-12-05T15:16:16.585880+00:00",
+        "published_at": "2026-11-03T20:41:31+00:00",
+        "retrieved_at": "2026-12-11T10:29:07.098659+00:00",
         "region": "INTL"
       },
       {
@@ -278,7 +287,7 @@
         "source": "SEMI.org",
         "source_url": "https://www.semi.org",
         "published_at": "2026-10-12T14:35:41+00:00",
-        "retrieved_at": "2026-12-05T15:16:16.585880+00:00",
+        "retrieved_at": "2026-12-11T10:29:07.098659+00:00",
         "region": "INTL"
       },
       {
@@ -287,19 +296,19 @@
         "source": "SEMI.org",
         "source_url": "https://www.semi.org",
         "published_at": "2026-08-27T07:00:00+00:00",
-        "retrieved_at": "2026-12-05T15:16:16.585880+00:00",
+        "retrieved_at": "2026-12-11T10:29:07.098659+00:00",
         "region": "INTL"
       }
     ]
   },
   "score": {
-    "overall": 40.39,
+    "overall": 38.05,
     "components": {
-      "risk_adjusted_return": 11.62,
-      "drawdown_volatility": 27.48,
-      "trend_recovery": 46.21,
+      "risk_adjusted_return": 8.69,
+      "drawdown_volatility": 35.72,
+      "trend_recovery": 26.45,
       "concentration": 77.51,
-      "holding_uzi": 49.86
+      "holding_uzi": 48.86
     },
     "confidence": 0.9,
     "model": "fund-transparent-six-factor",
@@ -335,11 +344,11 @@
       "hard_failures": []
     },
     "reasons": [
-      "component risk_adjusted_return=11.62",
-      "component drawdown_volatility=27.48",
-      "component trend_recovery=46.21",
+      "component risk_adjusted_return=8.69",
+      "component drawdown_volatility=35.72",
+      "component trend_recovery=26.45",
       "component concentration=77.51",
-      "component holding_uzi=49.86",
+      "component holding_uzi=48.86",
       "evidence source_status=stale"
     ],
     "invalidation_rules": [
@@ -347,7 +356,7 @@
       "stale evidence requires confirmation",
       "hard_risk_flags or overall < 40 requires renewed research review"
     ],
-    "timestamp": "2026-12-05T15:16:08.488071+00:00"
+    "timestamp": "2026-12-11T10:28:59.749287+00:00"
   },
   "source_status": {
     "history": {
@@ -356,9 +365,9 @@
         "https://api.fund.eastmoney.com/f10/lsjz?fundCode=025209&pageIndex=1&pageSize=180",
         "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=025209&topline=10&year=&month="
       ],
-      "attempted_at": "2026-12-05T15:16:08.488071+00:00",
-      "retrieved_at": "2026-12-05T15:16:11.502879+00:00",
-      "last_success_at": "2026-12-05T15:16:11.502879+00:00",
+      "attempted_at": "2026-12-11T10:28:59.749287+00:00",
+      "retrieved_at": "2026-12-11T10:29:04.138824+00:00",
+      "last_success_at": "2026-12-11T10:29:04.138824+00:00",
       "stale": false,
       "error": "",
       "coverage": {}
@@ -369,9 +378,9 @@
         "https://api.fund.eastmoney.com/f10/lsjz?fundCode=025209&pageIndex=1&pageSize=180",
         "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=025209&topline=10&year=&month="
       ],
-      "attempted_at": "2026-12-05T15:16:08.488071+00:00",
-      "retrieved_at": "2026-12-05T15:16:11.502879+00:00",
-      "last_success_at": "2026-12-05T15:16:11.502879+00:00",
+      "attempted_at": "2026-12-11T10:28:59.749287+00:00",
+      "retrieved_at": "2026-12-11T10:29:04.138824+00:00",
+      "last_success_at": "2026-12-11T10:29:04.138824+00:00",
       "stale": false,
       "error": "",
       "coverage": {}
@@ -382,9 +391,9 @@
         "https://api.fund.eastmoney.com/f10/lsjz?fundCode=025209&pageIndex=1&pageSize=180",
         "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=025209&topline=10&year=&month="
       ],
-      "attempted_at": "2026-12-05T15:16:08.488071+00:00",
+      "attempted_at": "2026-12-11T10:28:59.749287+00:00",
       "retrieved_at": "",
-      "last_success_at": "2026-12-05T10:39:37.115838+00:00",
+      "last_success_at": "2026-12-11T06:45:11.543400+00:00",
       "stale": true,
       "error": "502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/ulist.np/get?secids=1.603986%2C0.300223%2C1.688825%2C1.688536%2C0.300661%2C0.300475%2C1.688766%2C0.301308%2C1.605111%2C1.688525&fields=f12%2Cf14%2Cf2%2Cf3&fltt=2&invt=2",
       "coverage": {
@@ -399,9 +408,9 @@
         "https://api.fund.eastmoney.com/f10/lsjz?fundCode=025209&pageIndex=1&pageSize=180",
         "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=025209&topline=10&year=&month="
       ],
-      "attempted_at": "2026-12-05T15:16:08.488071+00:00",
+      "attempted_at": "2026-12-11T10:28:59.749287+00:00",
       "retrieved_at": "",
-      "last_success_at": "2026-12-05T10:39:37.115838+00:00",
+      "last_success_at": "2026-12-11T06:45:11.543400+00:00",
       "stale": true,
       "error": "502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/ulist.np/get?secids=1.603986%2C0.300223%2C1.688825%2C1.688536%2C0.300661%2C0.300475%2C1.688766%2C0.301308%2C1.605111%2C1.688525&fields=f12%2Cf14%2Cf2%2Cf3&fltt=2&invt=2",
       "coverage": {}
@@ -412,9 +421,9 @@
         "https://www.miit.gov.cn",
         "https://www.csrc.gov.cn"
       ],
-      "attempted_at": "2026-12-05T15:16:08.488071+00:00",
-      "retrieved_at": "2026-12-05T15:16:08.488071+00:00",
-      "last_success_at": "2026-12-05T15:16:08.488071+00:00",
+      "attempted_at": "2026-12-11T10:28:59.749287+00:00",
+      "retrieved_at": "2026-12-11T10:28:59.749287+00:00",
+      "last_success_at": "2026-12-11T10:28:59.749287+00:00",
       "stale": false,
       "error": "",
       "coverage": {}
@@ -422,12 +431,12 @@
     "news_INTL": {
       "provider": "fetch_news",
       "source_urls": [
-        "https://www.wsts.org",
-        "https://www.semi.org"
+        "https://www.semi.org",
+        "https://www.wsts.org"
       ],
-      "attempted_at": "2026-12-05T15:16:08.488071+00:00",
-      "retrieved_at": "2026-12-05T15:16:08.488071+00:00",
-      "last_success_at": "2026-12-05T15:16:08.488071+00:00",
+      "attempted_at": "2026-12-11T10:28:59.749287+00:00",
+      "retrieved_at": "2026-12-11T10:28:59.749287+00:00",
+      "last_success_at": "2026-12-11T10:28:59.749287+00:00",
       "stale": false,
       "error": "",
       "coverage": {}

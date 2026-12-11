@@ -27,13 +27,13 @@
   "risk_flags": [
     "最大回撤 -75.0%"
   ],
-  "attempted_at": "2026-12-05T10:39:40.532851+00:00",
-  "last_success_at": "2026-12-05T10:39:40.532851+00:00",
+  "attempted_at": "2026-12-11T06:45:16.025652+00:00",
+  "last_success_at": "2026-12-11T06:45:16.025652+00:00",
   "stale": false,
   "error": "",
   "run": {
-    "id": "47510449503",
-    "depth": "medium",
+    "id": "48730678772",
+    "depth": "lite",
     "status": "refreshed_this_run"
   },
   "upstream": {

@@ -3,13 +3,13 @@
   "model": "UZI-Skill",
   "model_version": "3.9.2",
   "upstream_commit": "fce996c33e70eddce8e375f53cd252b549eb3d7c",
-  "overall": 48.1,
-  "panel_consensus": 23.5,
-  "fundamental_score": 62.1,
+  "overall": 44.2,
+  "panel_consensus": 13.8,
+  "fundamental_score": 61.4,
   "school_scores": {
-    "A": 33.8,
-    "B": 2.1,
-    "C": 47.4,
+    "A": 23.0,
+    "B": 0.7,
+    "C": 53.2,
     "D": 22.7,
     "E": 42.6,
     "F": 0.0,
@@ -18,22 +18,22 @@
     "I": 3.6
   },
   "signal_distribution": {
-    "bullish": 5,
-    "neutral": 11,
-    "bearish": 27,
-    "skip": 23
+    "bullish": 6,
+    "neutral": 9,
+    "bearish": 47,
+    "skip": 4
   },
   "verdict": "谨慎 · 7 派看空",
   "risk_flags": [
-    "ROE 最新 3.1% 偏低"
+    "ROE 最新 0.0% 偏低"
   ],
-  "attempted_at": "2026-12-05T10:39:40.532851+00:00",
-  "last_success_at": "2026-12-05T10:39:40.532851+00:00",
+  "attempted_at": "2026-12-11T06:45:16.025652+00:00",
+  "last_success_at": "2026-12-11T06:45:16.025652+00:00",
   "stale": false,
   "error": "",
   "run": {
-    "id": "47510449503",
-    "depth": "medium",
+    "id": "48730678772",
+    "depth": "lite",
     "status": "refreshed_this_run"
   },
   "upstream": {

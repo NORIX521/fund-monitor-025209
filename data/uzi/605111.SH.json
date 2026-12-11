@@ -25,17 +25,17 @@
   },
   "verdict": "谨慎 · 5 派看空",
   "risk_flags": [
-    "当前 PE 34x，估值偏高",
+    "当前 PE 33x，估值偏高",
     "—行业竞争加剧风险",
     "宏观经济或政策环境变化"
   ],
-  "attempted_at": "2026-12-05T10:39:40.532851+00:00",
-  "last_success_at": "2026-12-05T10:39:40.532851+00:00",
+  "attempted_at": "2026-12-11T06:45:16.025652+00:00",
+  "last_success_at": "2026-12-11T06:45:16.025652+00:00",
   "stale": false,
   "error": "",
   "run": {
-    "id": "47510449503",
-    "depth": "medium",
+    "id": "48730678772",
+    "depth": "lite",
     "status": "refreshed_this_run"
   },
   "upstream": {
