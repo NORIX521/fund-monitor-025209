@@ -13,21 +13,6 @@
     "holding_report_date": "2026 Q3",
     "history": [
       {
-        "date": "2026-11-13",
-        "nav": 1.7954,
-        "change_pct": -4.23
-      },
-      {
-        "date": "2026-11-16",
-        "nav": 1.6935,
-        "change_pct": -5.68
-      },
-      {
-        "date": "2026-11-17",
-        "nav": 1.6617,
-        "change_pct": -1.88
-      },
-      {
         "date": "2026-11-18",
         "nav": 1.6848,
         "change_pct": 1.39
@@ -111,6 +96,21 @@
         "date": "2026-12-10",
         "nav": 1.6901,
         "change_pct": 0.66
+      },
+      {
+        "date": "2026-12-11",
+        "nav": 1.6553,
+        "change_pct": -2.06
+      },
+      {
+        "date": "2026-12-14",
+        "nav": 1.6552,
+        "change_pct": -0.01
+      },
+      {
+        "date": "2026-12-15",
+        "nav": 1.6689,
+        "change_pct": 0.83
       }
     ],
     "holdings": [
@@ -195,16 +195,7 @@
         "source": "工业和信息化部",
         "source_url": "https://www.miit.gov.cn",
         "published_at": "2026-12-02T18:29:00+08:00",
-        "retrieved_at": "2026-12-11T10:29:04.139477+00:00",
-        "region": "CN"
-      },
-      {
-        "title": "贵州振华风光半导体股份有限公司注册阶段问询问题 - 中国证券监督管理委员会",
-        "article_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPelZnZmpHT3FFZUdra3pseFpfSkJGaWU3dXlFWldiMzZNM2x1TlpWcWVaSEp5V0dyb09GQnlMb1NNd3J0bV9INE80Z2lOQ0tMZzYtdEFMZHpXTzRBU0xkUHlGYVp1OTd2YWY4?oc=5",
-        "source": "中国证券监督管理委员会",
-        "source_url": "https://www.csrc.gov.cn",
-        "published_at": "2026-11-30T21:09:22+00:00",
-        "retrieved_at": "2026-12-11T10:29:04.139477+00:00",
+        "retrieved_at": "2026-12-16T10:29:55.214706+00:00",
         "region": "CN"
       },
       {
@@ -213,7 +204,7 @@
         "source": "中国证券监督管理委员会",
         "source_url": "https://www.csrc.gov.cn",
         "published_at": "2026-11-30T19:11:12+00:00",
-        "retrieved_at": "2026-12-11T10:29:04.139477+00:00",
+        "retrieved_at": "2026-12-16T10:29:55.214706+00:00",
         "region": "CN"
       },
       {
@@ -222,7 +213,7 @@
         "source": "中国证券监督管理委员会",
         "source_url": "https://www.csrc.gov.cn",
         "published_at": "2026-11-28T20:10:48+00:00",
-        "retrieved_at": "2026-12-11T10:29:04.139477+00:00",
+        "retrieved_at": "2026-12-16T10:29:55.214706+00:00",
         "region": "CN"
       },
       {
@@ -231,36 +222,45 @@
         "source": "中国证券监督管理委员会",
         "source_url": "https://www.csrc.gov.cn",
         "published_at": "2026-11-20T08:00:00+00:00",
-        "retrieved_at": "2026-12-11T10:29:04.139477+00:00",
+        "retrieved_at": "2026-12-16T10:29:55.214706+00:00",
         "region": "CN"
       },
       {
-        "title": "陕西源杰半导体科技股份有限公司问询回复_中国证券监督管理委员会 - 中国证券监督委员会",
-        "article_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vdFJUYjVybkY3clJkYVNNTmZ2ak92TE8tSkpabEJyNFNnYXA5RDhlMWoyN1dkMk9ZZU1IVGd3eWFuZ0NTdjJwYWprdkZxb0N3RERsVEwwajN4V2c2SXozMWxyczJVSU92Ymdv?oc=5",
-        "source": "中国证券监督委员会",
+        "title": "比亚迪半导体股份有限公司注册阶段问询问题_中国证券监督管理委员会 - 中国证券监督管理委员会",
+        "article_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BQ0hrUjQ5d3B6bTdIVWcwdVFhd0dYQW9xS3otUkF1ak9OYXd3bkRsb3hRMUZXdDVQcU50UzR6OWFya195bEJEblVTM2pqT3BkVHpydmdUdkpWS0w3UVN6d2tBRFNQLXh3RkI4?oc=5",
+        "source": "中国证券监督管理委员会",
         "source_url": "https://www.csrc.gov.cn",
-        "published_at": "2026-11-05T10:34:35+00:00",
-        "retrieved_at": "2026-12-11T10:29:04.139477+00:00",
+        "published_at": "2026-11-15T12:46:55+00:00",
+        "retrieved_at": "2026-12-16T10:29:55.214706+00:00",
+        "region": "CN"
+      },
+      {
+        "title": "关于对恒烁半导体（合肥）股份有限公司采取出具警示函措施的决定_安徽监管局 - 中国证券监督管理委员会",
+        "article_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wdkpGOEVva3ZMOUhoakkzX2dNaUlJZ1ZZcUpjUXVNRFNoNU8zTW8wNThRN1hHeGpxWUZLeWNqelpfTklWbVdPT2ZaeHIyM214aGZ3T3pYWGpmV2d0UjVWbFZ5NHcyM3NGNHlkZw?oc=5",
+        "source": "中国证券监督管理委员会",
+        "source_url": "https://www.csrc.gov.cn",
+        "published_at": "2026-11-14T05:08:25+00:00",
+        "retrieved_at": "2026-12-16T10:29:55.214706+00:00",
         "region": "CN"
       }
     ],
     "INTL": [
-      {
-        "title": "The Next Decade of Semiconductor Scaling - SEMI.org",
-        "article_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FbnZDd1NKN0JEbi1PMEU1NkUzdVRkLVc2VENIZk1EZGJNYndfeU9NQlJFb25PbExEdmJBMVNoRnFZZDZ4YWJOS2FWMmQ0SnVmQWhpZHA5TVZ6RXhkQWt5UjBKV0s1amg2YWFzcGtTMmFWZw?oc=5",
-        "source": "SEMI.org",
-        "source_url": "https://www.semi.org",
-        "published_at": "2026-12-11T06:51:00+00:00",
-        "retrieved_at": "2026-12-11T10:29:07.098659+00:00",
-        "region": "INTL"
-      },
       {
         "title": "Global Semiconductor Equipment Sales Projected to Reach a Record of $279 Billion in 2028, SEMI Reports - SEMI.org",
         "article_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdEtRVklveTU0ZzBxVnYwTC1JQUlEN09xcmFhRlFNRE8zdnd0ZjExMkl3WFowUHRKTHd5ZEpPWi1kLUNULWQxWjBhRUx6X1BlakZNS3ZJYWduVVVfVWJETlJUWGZTbmUxcHdQZFlid0ZYVEZEblQyd2h1MnBvTS1PLXQxOTVnWW9jdkFhREdwUGRKelRnV3FNYTl2U1AtanI5bi1hMTJoTTk4bUxYTTMyX2RMeFNNUVdraVlid0tLX0JYcHZJTFVEM09NQ0VLbVJPcUlhNmNNcnV4UF95dURoTjFhd3F0QQ?oc=5",
         "source": "SEMI.org",
         "source_url": "https://www.semi.org",
         "published_at": "2026-12-09T01:24:08+00:00",
-        "retrieved_at": "2026-12-11T10:29:07.098659+00:00",
+        "retrieved_at": "2026-12-16T10:29:58.597735+00:00",
+        "region": "INTL"
+      },
+      {
+        "title": "Global Semiconductor Equipment Billings Increased 45% Year-Over-Year in Q3 2026, SEMI Reports - SEMI.org",
+        "article_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaHdqdkhWdlZnR1VlS243SWJIcnBFbkh5cS1TeTB3MXhKRmxVRm9ENjF3MG5RVGpJZi0yOVJudjBhbmNWNzhhakhSZDRETUNiYVVKbkhISWFSNDV0X2VudThBd1Bkb0tCYW5KRXdjUzJwa25sMEwyV0lyTkVwSWpmOXVDcnNrOWdGU3g2aGhnVU1VV1N3V2FiSS03d2FVbUxrZTJHMDZBc0xTLWhTOVRDN0ZMZ1g1SlRmVnU5MmJuYTZXVkZzSGI4aHc5SUxiMGRtQk0wUDNCWml1dw?oc=5",
+        "source": "SEMI.org",
+        "source_url": "https://www.semi.org",
+        "published_at": "2026-12-03T08:00:00+00:00",
+        "retrieved_at": "2026-12-16T10:29:58.597735+00:00",
         "region": "INTL"
       },
       {
@@ -269,16 +269,16 @@
         "source": "WSTS",
         "source_url": "https://www.wsts.org",
         "published_at": "2026-12-01T07:16:33+00:00",
-        "retrieved_at": "2026-12-11T10:29:07.098659+00:00",
+        "retrieved_at": "2026-12-16T10:29:58.597735+00:00",
         "region": "INTL"
       },
       {
-        "title": "From Wafer to Chip: The Basics of Semiconductor Manufacturing (Asia) | SEMI - SEMI.org",
-        "article_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMlhNY1NQOFVNUHQ2aGg0MkVMaVZBV3lpNkM1SHJlcUNtTEtWWnJWYkRzQW11S2JZTlpIWko4Qnlad3ZzZUotNjRlMmxoOWEta2JsMEJ3bnUyTXlEVEZ5UG9DNWRPZDgwUmptbWgtSjh1NklFZzhiSHJ2Nk12SjNBT0N1eHB5N1p2WUE?oc=5",
+        "title": "From Military Service to Semiconductor Careers: Building Stronger Pathways for Veterans - SEMI.org",
+        "article_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUGJ0YjYwdlpOWG9KZG11TTdnOFRENGVKMmVzNkdVNzRLblhKOTVkOHRpOG8zN0pDMkVIUm1COTZ4czVJaHVuLXpaUUFPZUpKNllpSFJoVzlmRU9YMjQ3RzcwZERUUDl5OGFKaUlyNzFoX3pMT0VNa2dieHNLSTFEeEVxLUpyZFFSTUxrVmdqM2hWVHUxWnYzajF6dTNaTDdFc2VrUlZ1ZjBaN2NiNklaOGQxTndZdHM?oc=5",
         "source": "SEMI.org",
         "source_url": "https://www.semi.org",
-        "published_at": "2026-11-03T20:41:31+00:00",
-        "retrieved_at": "2026-12-11T10:29:07.098659+00:00",
+        "published_at": "2026-11-11T08:00:00+00:00",
+        "retrieved_at": "2026-12-16T10:29:58.597735+00:00",
         "region": "INTL"
       },
       {
@@ -286,8 +286,8 @@
         "article_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc2dQMl9hNkE3R05fTlViUEVPZjZJMFo2Yk84NUNvR1FVbnNSa3RhLUxlTDhfZ0YtaFpMWVVPTnpuRU1fY2dWU2VWamxiY2hkVllhZmlTYXFaS1c0dHdqbEIwbDZ6YUNHOWx6SWl1WU5NLTd6ZmEwNE5QdFJ1OWV4d1BZWGdVRVQxSTR2TXN5V1pEc0VPRy1pVUM5TS1RVm5MbGNXQTlueV8xMXdob3V4SFUyU3h6UQ?oc=5",
         "source": "SEMI.org",
         "source_url": "https://www.semi.org",
-        "published_at": "2026-10-12T14:35:41+00:00",
-        "retrieved_at": "2026-12-11T10:29:07.098659+00:00",
+        "published_at": "2026-10-12T07:00:00+00:00",
+        "retrieved_at": "2026-12-16T10:29:58.597735+00:00",
         "region": "INTL"
       },
       {
@@ -296,19 +296,19 @@
         "source": "SEMI.org",
         "source_url": "https://www.semi.org",
         "published_at": "2026-08-27T07:00:00+00:00",
-        "retrieved_at": "2026-12-11T10:29:07.098659+00:00",
+        "retrieved_at": "2026-12-16T10:29:58.597735+00:00",
         "region": "INTL"
       }
     ]
   },
   "score": {
-    "overall": 38.05,
+    "overall": 43.23,
     "components": {
-      "risk_adjusted_return": 8.69,
-      "drawdown_volatility": 35.72,
-      "trend_recovery": 26.45,
+      "risk_adjusted_return": 20.35,
+      "drawdown_volatility": 45.65,
+      "trend_recovery": 28.52,
       "concentration": 77.51,
-      "holding_uzi": 48.86
+      "holding_uzi": 49.0
     },
     "confidence": 0.9,
     "model": "fund-transparent-six-factor",
@@ -344,11 +344,11 @@
       "hard_failures": []
     },
     "reasons": [
-      "component risk_adjusted_return=8.69",
-      "component drawdown_volatility=35.72",
-      "component trend_recovery=26.45",
+      "component risk_adjusted_return=20.35",
+      "component drawdown_volatility=45.65",
+      "component trend_recovery=28.52",
       "component concentration=77.51",
-      "component holding_uzi=48.86",
+      "component holding_uzi=49.0",
       "evidence source_status=stale"
     ],
     "invalidation_rules": [
@@ -356,7 +356,7 @@
       "stale evidence requires confirmation",
       "hard_risk_flags or overall < 40 requires renewed research review"
     ],
-    "timestamp": "2026-12-11T10:28:59.749287+00:00"
+    "timestamp": "2026-12-16T10:29:51.466120+00:00"
   },
   "source_status": {
     "history": {
@@ -365,9 +365,9 @@
         "https://api.fund.eastmoney.com/f10/lsjz?fundCode=025209&pageIndex=1&pageSize=180",
         "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=025209&topline=10&year=&month="
       ],
-      "attempted_at": "2026-12-11T10:28:59.749287+00:00",
-      "retrieved_at": "2026-12-11T10:29:04.138824+00:00",
-      "last_success_at": "2026-12-11T10:29:04.138824+00:00",
+      "attempted_at": "2026-12-16T10:29:51.466120+00:00",
+      "retrieved_at": "2026-12-16T10:29:55.214203+00:00",
+      "last_success_at": "2026-12-16T10:29:55.214203+00:00",
       "stale": false,
       "error": "",
       "coverage": {}
@@ -378,9 +378,9 @@
         "https://api.fund.eastmoney.com/f10/lsjz?fundCode=025209&pageIndex=1&pageSize=180",
         "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=025209&topline=10&year=&month="
       ],
-      "attempted_at": "2026-12-11T10:28:59.749287+00:00",
-      "retrieved_at": "2026-12-11T10:29:04.138824+00:00",
-      "last_success_at": "2026-12-11T10:29:04.138824+00:00",
+      "attempted_at": "2026-12-16T10:29:51.466120+00:00",
+      "retrieved_at": "2026-12-16T10:29:55.214203+00:00",
+      "last_success_at": "2026-12-16T10:29:55.214203+00:00",
       "stale": false,
       "error": "",
       "coverage": {}
@@ -391,7 +391,7 @@
         "https://api.fund.eastmoney.com/f10/lsjz?fundCode=025209&pageIndex=1&pageSize=180",
         "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=025209&topline=10&year=&month="
       ],
-      "attempted_at": "2026-12-11T10:28:59.749287+00:00",
+      "attempted_at": "2026-12-16T10:29:51.466120+00:00",
       "retrieved_at": "",
       "last_success_at": "2026-12-11T06:45:11.543400+00:00",
       "stale": true,
@@ -408,7 +408,7 @@
         "https://api.fund.eastmoney.com/f10/lsjz?fundCode=025209&pageIndex=1&pageSize=180",
         "https://fundf10.eastmoney.com/FundArchivesDatas.aspx?type=jjcc&code=025209&topline=10&year=&month="
       ],
-      "attempted_at": "2026-12-11T10:28:59.749287+00:00",
+      "attempted_at": "2026-12-16T10:29:51.466120+00:00",
       "retrieved_at": "",
       "last_success_at": "2026-12-11T06:45:11.543400+00:00",
       "stale": true,
@@ -421,9 +421,9 @@
         "https://www.miit.gov.cn",
         "https://www.csrc.gov.cn"
       ],
-      "attempted_at": "2026-12-11T10:28:59.749287+00:00",
-      "retrieved_at": "2026-12-11T10:28:59.749287+00:00",
-      "last_success_at": "2026-12-11T10:28:59.749287+00:00",
+      "attempted_at": "2026-12-16T10:29:51.466120+00:00",
+      "retrieved_at": "2026-12-16T10:29:51.466120+00:00",
+      "last_success_at": "2026-12-16T10:29:51.466120+00:00",
       "stale": false,
       "error": "",
       "coverage": {}
@@ -434,9 +434,9 @@
         "https://www.semi.org",
         "https://www.wsts.org"
       ],
-      "attempted_at": "2026-12-11T10:28:59.749287+00:00",
-      "retrieved_at": "2026-12-11T10:28:59.749287+00:00",
-      "last_success_at": "2026-12-11T10:28:59.749287+00:00",
+      "attempted_at": "2026-12-16T10:29:51.466120+00:00",
+      "retrieved_at": "2026-12-16T10:29:51.466120+00:00",
+      "last_success_at": "2026-12-16T10:29:51.466120+00:00",
       "stale": false,
       "error": "",
       "coverage": {}

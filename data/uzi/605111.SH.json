@@ -3,9 +3,9 @@
   "model": "UZI-Skill",
   "model_version": "3.9.2",
   "upstream_commit": "fce996c33e70eddce8e375f53cd252b549eb3d7c",
-  "overall": 47.3,
+  "overall": 47.0,
   "panel_consensus": 16.4,
-  "fundamental_score": 63.5,
+  "fundamental_score": 63.0,
   "school_scores": {
     "A": 44.9,
     "B": 0.0,
@@ -25,16 +25,16 @@
   },
   "verdict": "谨慎 · 5 派看空",
   "risk_flags": [
-    "当前 PE 33x，估值偏高",
+    "当前 PE 34x，估值偏高",
     "—行业竞争加剧风险",
     "宏观经济或政策环境变化"
   ],
-  "attempted_at": "2026-12-11T06:45:16.025652+00:00",
-  "last_success_at": "2026-12-11T06:45:16.025652+00:00",
+  "attempted_at": "2026-12-16T06:45:07.277637+00:00",
+  "last_success_at": "2026-12-16T06:45:07.277637+00:00",
   "stale": false,
   "error": "",
   "run": {
-    "id": "48730678772",
+    "id": "49737486833",
     "depth": "lite",
     "status": "refreshed_this_run"
   },
