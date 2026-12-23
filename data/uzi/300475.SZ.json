@@ -4,10 +4,10 @@
   "model_version": "3.9.2",
   "upstream_commit": "fce996c33e70eddce8e375f53cd252b549eb3d7c",
   "overall": 46.8,
-  "panel_consensus": 17.8,
+  "panel_consensus": 17.9,
   "fundamental_score": 62.5,
   "school_scores": {
-    "A": 36.1,
+    "A": 37.8,
     "B": 17.2,
     "C": 44.8,
     "D": 20.0,
@@ -27,12 +27,12 @@
   "risk_flags": [
     "最大回撤 -75.9%"
   ],
-  "attempted_at": "2026-12-16T06:45:07.277637+00:00",
-  "last_success_at": "2026-12-16T06:45:07.277637+00:00",
+  "attempted_at": "2026-12-22T19:59:50.442626+00:00",
+  "last_success_at": "2026-12-22T19:59:50.442626+00:00",
   "stale": false,
   "error": "",
   "run": {
-    "id": "49737486833",
+    "id": "51155629701",
     "depth": "lite",
     "status": "refreshed_this_run"
   },

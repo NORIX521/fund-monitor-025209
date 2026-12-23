@@ -3,8 +3,8 @@
   "model": "UZI-Skill",
   "model_version": "3.9.2",
   "upstream_commit": "fce996c33e70eddce8e375f53cd252b549eb3d7c",
-  "overall": 48.0,
-  "panel_consensus": 20.2,
+  "overall": 48.4,
+  "panel_consensus": 20.9,
   "fundamental_score": 63.4,
   "school_scores": {
     "A": 27.2,
@@ -15,27 +15,27 @@
     "F": 0.0,
     "G": 34.5,
     "H": 24.0,
-    "I": 3.6
+    "I": 46.1
   },
   "signal_distribution": {
     "bullish": 7,
-    "neutral": 14,
-    "bearish": 41,
+    "neutral": 15,
+    "bearish": 40,
     "skip": 4
   },
-  "verdict": "谨慎 · 7 派看空",
+  "verdict": "谨慎 · 6 派看空",
   "risk_flags": [
-    "当前 PE 46x，估值偏高",
+    "当前 PE 44x，估值偏高",
     "ROE 最低 -3.6%，盈利稳定性不足",
     "半导体行业竞争加剧风险",
     "宏观经济或政策环境变化"
   ],
-  "attempted_at": "2026-12-16T06:45:07.277637+00:00",
-  "last_success_at": "2026-12-16T06:45:07.277637+00:00",
+  "attempted_at": "2026-12-22T19:59:50.442626+00:00",
+  "last_success_at": "2026-12-22T19:59:50.442626+00:00",
   "stale": false,
   "error": "",
   "run": {
-    "id": "49737486833",
+    "id": "51155629701",
     "depth": "lite",
     "status": "refreshed_this_run"
   },
