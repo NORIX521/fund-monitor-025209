@@ -3,9 +3,9 @@
   "model": "UZI-Skill",
   "model_version": "3.9.2",
   "upstream_commit": "fce996c33e70eddce8e375f53cd252b549eb3d7c",
-  "overall": 54.5,
+  "overall": 53.5,
   "panel_consensus": 35.9,
-  "fundamental_score": 64.2,
+  "fundamental_score": 62.5,
   "school_scores": {
     "A": 54.9,
     "B": 30.5,
@@ -27,12 +27,12 @@
   "risk_flags": [
     "最大回撤 -76.5%"
   ],
-  "attempted_at": "2026-12-24T19:38:27.540632+00:00",
-  "last_success_at": "2026-12-24T19:38:27.540632+00:00",
+  "attempted_at": "2026-12-25T19:25:22.868807+00:00",
+  "last_success_at": "2026-12-25T19:25:22.868807+00:00",
   "stale": false,
   "error": "",
   "run": {
-    "id": "51654314445",
+    "id": "51836074140",
     "depth": "lite",
     "status": "refreshed_this_run"
   },

@@ -3,9 +3,9 @@
   "model": "UZI-Skill",
   "model_version": "3.9.2",
   "upstream_commit": "fce996c33e70eddce8e375f53cd252b549eb3d7c",
-  "overall": 53.1,
+  "overall": 52.0,
   "panel_consensus": 30.1,
-  "fundamental_score": 64.9,
+  "fundamental_score": 63.2,
   "school_scores": {
     "A": 36.7,
     "B": 10.6,
@@ -25,17 +25,14 @@
   },
   "verdict": "观望偏空 · 5 派看空",
   "risk_flags": [
-    "资产负债率 68%，财务杠杆偏高",
-    "ROE 最低 -29.0%，盈利稳定性不足",
-    "—行业竞争加剧风险",
-    "宏观经济或政策环境变化"
+    "最大回撤 -77.6%"
   ],
-  "attempted_at": "2026-12-24T19:38:27.540632+00:00",
-  "last_success_at": "2026-12-24T19:38:27.540632+00:00",
+  "attempted_at": "2026-12-25T19:25:22.868807+00:00",
+  "last_success_at": "2026-12-25T19:25:22.868807+00:00",
   "stale": false,
   "error": "",
   "run": {
-    "id": "51654314445",
+    "id": "51836074140",
     "depth": "lite",
     "status": "refreshed_this_run"
   },
